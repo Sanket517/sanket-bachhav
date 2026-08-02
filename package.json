@@ -1,0 +1,10 @@
+{
+  "name": "oceanic-creation-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A deep-sea inspired creation platform front page prototype.",
+  "scripts": {
+    "start": "python3 -m http.server 4173",
+    "check": "python3 - <<'PY'\nfrom pathlib import Path\nassert Path('index.html').read_text()\nassert Path('src/styles.css').read_text()\nprint('static assets present')\nPY"
+  }
+}
